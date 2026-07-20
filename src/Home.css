@@ -1,0 +1,111 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.Goods-Item{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.modelIphone{
+    width: 262px;
+    padding:5px;
+    border: 1px solid #d3d3d3;
+    border-radius: 8px;
+    margin-right:15px;
+    margin-bottom:20px;
+    cursor: pointer;
+    height:540px;
+}
+.modelIphoneHome{
+    width: 262px;
+    padding:5px;
+    border: 1px solid #d3d3d3;
+    border-radius: 8px;
+    margin-right:15px;
+    height: 345px;
+    cursor: pointer;
+}
+.infoInBlock{
+    margin-left:25px;
+    margin-right:25px;
+    justify-content: space-between;
+    display: flex;
+}
+.price{
+    font-size:20px;
+    margin-right: 8px;
+}
+hr{
+    width:210px;
+    color: #d3d3d3;
+}
+.mainPrice{
+    display: flex;
+    font-size:20px;
+}
+.image img{
+    transition: transform 0.2s ease-in-out;
+}
+.image img:hover{
+    transform: scale(1.1);
+}
+.favoritesAddToCart{
+    width: 25px;
+    height: auto;
+    cursor: pointer;
+    margin-left: 21px;
+}
+
+
+
+
+
+
+
+.buttonAddToCart{
+    width: 165px;
+    height: 35px;
+    border: 1px;
+    border-radius: 8px;
+    margin-left:25px;
+    background-color: #1e90ff;
+    cursor: pointer;
+}
+.buttonAddToCart:hover {
+    opacity: 0.8;
+}
+.buttonPassive{
+    color: white;
+}
+
+
+
+
+.New-Goods-Item{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

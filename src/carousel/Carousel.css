@@ -1,0 +1,30 @@
+
+.main-container{
+    height: 450px;
+    max-width: 1100px;
+    margin: 40px auto;
+    display: flex;
+    align-items:center;
+
+}
+
+.window{
+    height: 100%;
+    width: 1000px;
+    overflow: hidden;
+}
+
+.all-pages-container{
+    height: 100%;
+    width: 100%;
+    display:flex;
+    user-select: none;
+
+    transition: translate;
+    transition-property: transform;
+    transition-duration: 300ms;
+    transition-timing-function: ease-in-out;
+}
+.arrow{
+    cursor:pointer;
+}

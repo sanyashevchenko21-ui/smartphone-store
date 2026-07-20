@@ -1,0 +1,100 @@
+.mobilePhones{
+    font-size:70px;
+}
+.filterBlock{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.filter{
+    left:1rem;
+    font-size:18px;
+    position: absolute;
+}
+.Sort-by{
+    color:#808080;
+}
+.filterButton{
+    font-size:20px;
+    font-family: Snell Roundhand, cursive;
+    padding-left: 4px;
+    padding-right:25px;
+    border-radius: 8px;
+    /*appearance: none;*/
+}
+
+
+
+.IphonePhotoAndCharacters{
+    display: flex;
+}
+.imagePhoneMini{
+ display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin-right: 10px;
+    margin-top:100px;
+}
+.imageIphoneMiniMainBlock{
+    border: 1px solid #d3d3d3;
+    border-radius: 12px;
+    padding: 5px;
+    cursor: pointer;
+}
+.IphoneMainBlock{
+    padding: 1rem;
+    margin-left: 130px;
+    display: flex;
+}
+.TextIphoneMainBlock{
+    padding: 100px;
+    position: sticky; /* Включаем режим липучки */
+    top: 20px;
+}
+.Text-Available-colors{
+    font-size:21px ;
+    color:#808080;
+}
+.PriceIphoneMainBlock{
+    font-size: 40px;
+    margin-top: 30px;
+}
+.hr-in-IphoneMainBlock{
+    width: 700px;
+}
+.buttonGB-in-IphoneMainBlock{
+    all: unset;
+    font-size: 23px;
+    margin-right:20px;
+    padding: 5px;
+    border: 1px solid #d3d3d3;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.MainButtonAddToCart{
+    font-size: 20px;
+    width: 220px;
+    height: 55px;
+    border: 1px;
+    border-radius: 8px;
+    background-color: #1e90ff;
+    cursor: pointer;
+    margin-top: 40px;
+}
+.MainButtonAddToCart:hover {
+    opacity: 0.8;
+}
+
+.AddIphoneMainBlock{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    max-width: 1200px;
+}
+.activeBlock{
+    position: sticky;
+    top: 50px;
+}
+.Text-Apple-iPhone{
+    padding: 120px;
+    font-family: Helvetica;
+    font-size: 50px;
+}

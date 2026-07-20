@@ -1,0 +1,27 @@
+.mainModul{
+    width:40%;
+    margin: 140px auto 0;
+    border: 1px solid #d3d3d3;
+    border-radius: 8px;
+    padding: 1px;
+}
+.modul{
+    display: flex;
+    align-items: center;
+}
+.buttonGB-in-Cart{
+    all: unset;
+    font-size: 23px;
+    margin-right:10px;
+    padding: 5px;
+    border: 1px solid #d3d3d3;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.blockPlus{
+    display: flex;
+}
+.totalPrice{
+    margin-left: 50px;
+    font-size: 35px;
+}

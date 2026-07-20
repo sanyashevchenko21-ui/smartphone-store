@@ -1,0 +1,11 @@
+.buttonNav{
+    cursor: pointer;
+    transition:color 500ms ease;
+}
+.shopCart{
+    cursor: pointer;
+    top:30px;
+    width:450px;
+    min-height:100px;
+    background-color:red;
+}
